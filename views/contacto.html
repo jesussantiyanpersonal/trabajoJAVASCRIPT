@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicicletas MG - Contacto</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="./../css/comunes.css">
+    <link rel="stylesheet" href="./../css/contacto.css">
+</head>
+<body>
+
+    <!--..........................CABECERA...............................-->
+
+    <header>
+        <div class="identificacion">
+            <img class="logo" src="./../images/logo.jpg" alt="logotipo" width="570" height="469">
+            <div>
+                <h1>Bicicletas MG</h1>
+                <p>Venta y reparación</p>
+            </div>
+            <img class="logo" src="./../images/logo.jpg" alt="logotipo" width="570" height="469">
+        </div>            
+    </header>
+
+<!--...........................BARRA DE NAVEGACION.........................-->
+
+    <nav>
+        <div class="nav">
+            <div class="enlaces">
+                <a href="./../index.html">Inicio</a>
+                <a href="./galeria.html">Galería</a>
+                <a href="./presupuesto.html">Presupuesto</a>
+                <a class= "resaltar" href="#">Contacto</a>
+            </div>
+            <div class="ubicacion"><a href="./../index.html">&gt; Inicio</a> &gt; Contacto</div>
+        </div>
+    </nav>           
+
+<!--.........................PARTE PRINCIPAL DEL DOCUMENTO..................-->
+
+    <main>
+        <div class="localizacion">
+            <h2 class="h2-main">ENCUÉNTRANOS</h2>
+            <div id="mapa"></div>
+        </div>
+
+        <div class="contact">
+            <h2 class="h2-main">VISÍTANOS</h2>
+            <p class="direccion">
+                Bicicletas MG<br>
+                Calle Rosa, 2<br>
+                13003 Ciudad Real
+            </p>
+        </div>
+
+        <div class="contact">
+            <h2 class="h2-main">CONTÁCTANOS</h2>
+            <ul>
+                <li>
+                    <img src="./../images/pie/telefono.png" alt="telefono" width="20" height="20">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/whatsapp.svg" alt="whtasapp" width="20" height="20">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/email.png" alt="email" width="20" height="20">
+                    bicicletasMG@bicicletasMG.es
+                </li>
+            </ul>
+        </div>
+
+        <div class="contact">
+            <h2 class="h2-main">HORARIO</h2>
+            <div>
+                <h3 class="h3-main">De lunes a viernes:</h3>
+                <p>De 10:00 a 14:00 y de 17:00 a 20:30</p>
+            </div>
+            <div>
+                <h3 class="h3-main">Sábados:</h3>
+                <p>De 10:00 a 13:30</p>
+            </div>
+            <p>
+                Sábados tarde, domingos y festivos cerrado
+            </p>
+        </div>
+    </main>
+
+<!--................................PIE....................................-->
+
+    <footer>
+        <div>
+            <h2>Información de contacto</h2>
+            <p class="direccion">
+                Bicicletas MG<br>
+                Calle Rosa, 2<br>
+                13003 Ciudad Real
+            </p>
+        </div>
+        <div>
+            <h2>Pregúntanos</h2>
+            <ul>
+                <li>
+                    <img src="./../images/pie/telefono.png" alt="telefono" width="512" height="512">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/whatsapp.svg" alt="whtasapp" width="20" height="20">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/email.png" alt="email" width="50" height="50">
+                    bicicletasMG@bicicletasMG.es
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2>Síguenos en redes</h2>
+            <ul>
+                <li>
+                    <a href="https://www.tiktok.com/es" target="_blank" title="TikTok">
+                        <img src="./../images/pie/redes_sociales/tiktok.svg" alt="Tik-Tok" width="20" height="20">
+                    </a>
+                    <a href="https://www.tiktok.com/es" target="_blank" title="TikTok">TikTok</a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com" target="_blank" title="Instagran">
+                        <img src="./../images/pie/redes_sociales/instagram.svg" alt="Tik-Tok" width="20" height="20">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" title="Instagran">Instagran</a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com" target="_blank" title="Linkedin">
+                        <img src="./../images/pie/redes_sociales/linkedin.svg" alt="Linkedin" width="20" height="20">
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank" title="Linkedin">Linkedln</a>
+                </li>
+            </ul>
+        </div>
+        <p class="avisoLegal" >&copy; Reservados todos los derechos</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="./../js/contacto.js"></script>
+</html>

@@ -1,0 +1,14 @@
+[
+    {
+        "nombre": "Bicicleta de carretera",
+        "precio": "1000"
+    },
+    {
+        "nombre": "Bicicleta de montaña",
+        "precio": "800"
+    },
+    {
+        "nombre": "Bicicleta de ciudad",
+        "precio": "700"
+    }
+]

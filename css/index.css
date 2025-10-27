@@ -1,0 +1,133 @@
+
+body{
+    background-color: brown;
+}
+/*-----------------------MAIN----------------*/
+
+main{
+    display:flex;
+    flex-direction: column;
+}
+
+main section{
+    width: 90%;
+    margin: 10px auto;
+}
+
+
+/*-------------section-1------------*/
+
+.s1 h2, .s1 h3{
+    text-align: center;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+.s1 h2{
+    font-size: 3em;;
+}
+
+.s1 h3{
+    font-size: 2em;;
+}
+
+.s1-a1{
+    display: flex;
+    justify-content: center;
+}
+
+.s1 img{
+    width: 200px;
+    height: 200px;
+    margin: 5px;
+}
+.s1 article{
+    margin: 20px;
+}
+
+
+/*----------section-2---------*/
+
+.s2 h2{
+    font-size: 2.5em;
+    text-align: center;
+    font-weight: bold;
+}
+.s2-a1, .s2-a2{
+    background-color: #ccc;
+    margin: 10px;
+}
+
+.s2-a1 h3, .s2-a1 p, .s2-a2 h3, .s2-a2 p, .s2-a2 h4{
+    padding: 10px;
+
+}
+
+.s2 p{
+    font-family:'Lucida San', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/*----------section-3----------*/
+
+.s3 h2{
+    font-size: 2.5em;
+    text-align: center;
+    font-weight: bold;
+}
+
+.s3 > div{
+    display: flex;
+    justify-content: center;
+}
+
+.s3 img{
+    width: 300px;
+    height: 300px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.s3 img:hover{
+    width: 350px;
+    height: 350px;
+}
+
+.leyenda{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:small;
+    background-color: white;
+    margin: 5px;
+    text-align: center;
+}
+
+.precio{
+    color:#f00;
+    font-weight: bold;
+}
+
+.tachado{
+    text-decoration: line-through;
+}
+
+
+/*----------section-4----------*/
+
+.s4{
+    width: 50%;
+    background-color: #ccc;
+}
+
+.s4 h2{
+    text-align: center;
+}
+
+.s4 div{
+    padding-left: 20px;
+    padding-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.negrita{
+    text-decoration: underline;
+    font-weight: bold;
+}

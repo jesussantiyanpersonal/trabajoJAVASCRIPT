@@ -1,0 +1,148 @@
+/*ESTILOS COMUNES PARA LAS CABECERAS Y PIES DE TODAS LAS PÁGINAS*/
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex-grow: 1;
+}
+
+
+/*----------------HEADER---------------*/
+
+header{
+    background-color: #00ffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding-bottom: 15px;
+    width: 100%;
+}
+
+.identificacion {
+    display: flex;
+}
+
+.logo{
+    width: 164px;
+    height: 132px;
+}
+
+.identificacion div{
+    margin: 0 auto;
+    text-align: center;
+    font-size: xx-large;
+}
+
+
+/*-------------ESTILOS DEL MAIN--------------*/
+
+main{
+    position: relative;
+    z-index: 10;
+}
+
+/*----------------HEADER NAV--------------*/
+
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    padding: 20px;
+}
+
+.nav{
+    background-color: greenyellow;
+    width: 35%;
+    border-radius: 50px;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nav a{
+    text-decoration: none;
+}
+
+.enlaces a{
+    background-color: #000000;
+    color: #ffffff;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.nav a:hover{
+    color:red;
+    background-color:#ddd;
+}
+
+.ubicacion{
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+.resaltar{
+    color: yellow !important;
+    background-color: #007bff !important;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 10px 10px !important;
+    border: 3px solid red;
+}
+
+
+/*------------FOOTER------------------*/
+
+footer{
+    padding: 40px 20px 40px 20px;
+    background: url("./../images/pie/fondo.jpg") no-repeat top/cover;
+    color:white;
+    display:grid;
+    grid-template-columns: 40% 1fr 20%;
+    grid-template-rows: 70% 30%;
+}
+
+footer h2{
+    margin-bottom: 15px;
+}
+
+.direccion{
+    line-height: 25px;
+}
+
+footer img{
+    width: 20px;
+    height: 20px;
+}
+
+footer li{
+    list-style-type:none;
+    margin-top:5px;
+}
+.avisoLegal{
+    text-align: center;
+    grid-column: 1/4;
+    margin-top:20px;
+}
+
+footer a{
+    text-decoration: none;
+    color:white;
+}
+
+li img{
+    width:20px;
+    height:20px;
+}

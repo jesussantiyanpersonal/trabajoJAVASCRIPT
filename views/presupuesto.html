@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicicletas MG - Presupuesto</title>
+    <link rel="stylesheet" href="./../css/comunes.css">
+    <link rel="stylesheet" href="./../css/presupuesto.css">
+</head>
+<body>
+
+    <!----------------------------CABECERA------------------------------------------------------>
+
+    <header>
+        <div class="identificacion">
+            <img class="logo" src="./../images/logo.jpg" alt="logotipo" width="570" height="469">
+            <div>
+                <h1>Bicicletas MG</h1>
+                <p>Venta y reparación</p>
+            </div>
+            <img class="logo" src="./../images/logo.jpg" alt="logotipo" width="570" height="469">
+        </div>
+    </header>
+
+<!--------------------------------BARRA DE NAVEGACIÓN---------------------------------------------->
+
+    <nav>
+        <div class="nav">
+            <div class="enlaces">
+                <a href="./../index.html">Inicio</a>
+                <a href="./galeria.html">Galería</a>
+                <a class="resaltar" href="#">Presupuesto</a>
+                <a href="./contacto.html">Contacto</a>
+            </div>
+            <div class="ubicacion"><a href="./../index.html">&gt; Inicio</a> &gt; Presupuesto</div>
+        </div>
+    </nav>           
+
+<!--------------------------------MAIN---------------------------------------------------------------->
+
+    <main>
+        <h2>Formulario de solicitud</h2>
+        
+        <form action="#" id="formulario" name="formulario" method="GET">
+
+            <!---------------------------Datos de contacto------------------------------------------->
+            <fieldset class="contacto">
+                <h3>Datos de contacto</h3>
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre (entre 3 y 15 caracteres)">
+                    <span>*</span>
+                </div>
+
+                <div>
+                    <label for="apellidos">Apellidos:</label>
+                    <input type="text" id="apellidos" name="apellidos" required placeholder="Escribe tu nombre (entre 3 y 40 caracteres)">
+                    <span>*</span>
+                </div>
+
+                <div>
+                    <label for="tel">Teléfono:</label>
+                    <input type="tel" id="tel" name="tel" required placeholder="Escribe tu número de teléfono (9 dígitos numéricos)">
+                    <span>*</span>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Escribe tu dirección de correo electrónico">
+                    <span>*</span>
+                </div>
+                <p>(*) Campo obligatorio</p>
+            </fieldset>
+
+            <!-----------------------------------Presupuesto----------------------------------------------------------------------->
+            <fieldset class="presupuesto">
+                <h3>Presupuesto</h3>
+
+                <div>
+                    <label for="producto">Elige un producto:</label>                
+                    <select name="producto" id="producto">
+                        <option value="0">Elige un producto</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="entrega">Plazo de entrega (en días):</label>
+                    <input type="number" id="entrega" name="entrega" min="3" max="15" required disabled>
+                    <label for="entrega">Obtendrás un descuento igual al número de días elegidos. Ejemplo: 3 días = 3% dto.</label>
+                </div>
+
+                <fieldset class="extras">
+                    <legend>&nbsp;Elija los extras para el producto&nbsp;</legend>
+
+                    <div>
+                        <input type="checkbox" id="montada" name="montada" value="75" disabled>
+                        <label for="montada">Montada (si no elige esta opción deberá montarla usted mismo). Precio 75 €.</label>
+                    </div>
+                    
+                    <div>
+                        <input type="checkbox" id="metalizada" name="metalizada" value="25" disabled>
+                        <label for="metalizada">Color metalizado. Precio 25 €.</label>
+                    </div>
+                    
+                    <div>
+                        <input type="checkbox" id="carbono" name="carbono" value="50" disabled>
+                        <label for="carbono">Cuadro de carbono. Precio 50 €.</label>
+                    </div>
+                    
+                    <div>
+                        <input type="checkbox" id="delantero" name="delantero" value="15" disabled>
+                        <label for="delantero">Faro delantero. Precio 15 €.</label>
+                    </div>
+                    
+                    <div>
+                        <input type="checkbox" id="trasero" name="trasero" value="10" disabled>
+                        <label for="trasero">Faro trasero. Precio 10 €.</label>
+                    </div>
+                </fieldset>
+                
+                <div>
+                    <label for="presupuesto">Total resupuesto: </label>
+                    <input type="text" id="presupuesto" name="presupuesto" value="0.00" disabled>
+                    <span>€</span>
+                </div>
+            </fieldset>
+
+            <!----------------Condiciones y envío del formulario------------------------------------->
+            <fieldset class="aceptar">
+                <h3>Aceptación de condiciones y envío de presupuesto</h3>
+
+                <div>
+                    <label for="condiciones">He leído la política de privacidad</label>
+                    <input type="checkbox" id="condiciones" name="condiciones" value="condiciones" checked>
+                </div>
+                
+                <input type="submit" name="enviar" id="enviar" value="Enviar formulario">
+            </fieldset>
+
+            <p class="derechos">Todos los derechos reservados</p>
+        </form>
+
+    </main>
+
+<!----------------------------------------FOTEER-------------------------------------------------------------->
+
+    <footer>
+
+        <!----------------------------Información de contacto------------------------------------------------->
+        <div>
+            <h2>Información de contacto</h2>
+            <p class="direccion">
+                Bicicletas MG<br>
+                Calle Rosa, 2<br>
+                13003 Ciudad Real
+            </p>
+        </div>
+
+        <!------------------------------Pregúntanos----------------------------------------------------------->
+        <div>
+            <h2>Pregúntanos</h2>
+            <ul>
+                <li>
+                    <img src="./../images/pie/telefono.png" alt="telefono" width="512" height="512">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/whatsapp.svg" alt="whtasapp" width="20" height="20">
+                    222 222 222
+                </li>
+                <li>
+                    <img src="./../images/pie/email.png" alt="email" width="50" height="50">
+                    bicicletasMG@bicicletasMG.es
+                </li>
+            </ul>
+        </div>
+
+        <!----------------------------------------Redes------------------------------------------------------->
+        <div>
+            <h2>Síguenos en redes</h2>
+            <ul>
+                <li>
+                    <a href="https://www.tiktok.com/es" target="_blank" title="TikTok">
+                        <img src="./../images/pie/redes_sociales/tiktok.svg" alt="Tik-Tok" width="20" height="20">
+                    </a>
+                    <a href="https://www.tiktok.com/es" target="_blank" title="TikTok">TikTok</a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com" target="_blank" title="Instagran">
+                        <img src="./../images/pie/redes_sociales/instagram.svg" alt="Tik-Tok" width="20" height="20">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" title="Instagran">Instagran</a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com" target="_blank" title="Linkedin">
+                        <img src="./../images/pie/redes_sociales/linkedin.svg" alt="Linkedin" width="20" height="20">
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank" title="Linkedin">Linkedln</a>
+                </li>
+            </ul>
+        </div>
+        <p class="avisoLegal" >&copy; Reservados todos los derechos</p>
+
+        <script src="./../js/presupuesto.js"></script>
+    </footer>
+</body>
+</html>

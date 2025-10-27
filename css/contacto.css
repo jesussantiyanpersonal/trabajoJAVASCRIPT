@@ -1,0 +1,46 @@
+body{
+    background: url("./../images/contacto/fondo-contacto.jpg") no-repeat top/cover;
+}
+/*-----------------MAIN---------------*/
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 3fr 1fr;
+}
+
+.localizacion{
+    grid-column: 1/4;
+    margin: 20px auto;
+}
+
+#mapa{
+    width: 60vw;
+    height: 70vh;
+}
+
+.contact{
+    margin: auto;
+    padding: 10px;
+    background-color: rgb(160, 91, 91);
+    color:white;;
+}
+
+.h2-main{
+    text-align: center;
+    font-style: italic;
+    font-size: 2em;
+}
+
+.h3-main{
+    font-size: 16px;
+    font-weight: normal;
+}
+
+main div p{
+    padding-bottom: 5px;
+}
+
+main div li{
+    list-style: none;
+}

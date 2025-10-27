@@ -1,0 +1,42 @@
+[
+    {
+        "img":"./../images/productos/carretera/1.jpg",
+        "modelo": "Bicicleta de carretera 1"
+    },
+    {
+        "img":"./../images/productos/carretera/2.jpg",
+        "modelo": "Bicicleta de carretera 2"
+    },
+    {
+        "img":"./../images/productos/carretera/3.jpg",
+        "modelo": "Bicicleta de carretera 3"
+    },
+    {
+        "img":"./../images/productos/carretera/4.jpg",
+        "modelo": "Bicicleta de carretera 4"
+    },
+    {
+        "img":"./../images/productos/carretera/5.jpg",
+        "modelo": "Bicicleta de carretera 5"
+    },
+    {
+        "img":"./../images/productos/carretera/6.jpg",
+        "modelo": "Bicicleta de carretera 6"
+    },
+    {
+        "img":"./../images/productos/carretera/7.jpg",
+        "modelo": "Bicicleta de carretera 7"
+    },
+    {
+        "img":"./../images/productos/carretera/8.jpg",
+        "modelo": "Bicicleta de carretera 8"
+    },
+    {
+        "img":"./../images/productos/carretera/9.jpg",
+        "modelo": "Bicicleta de carretera 9"
+    },
+    {
+        "img":"./../images/productos/carretera/10.jpg",
+        "modelo": "Bicicleta de carretera 10"
+    }
+]

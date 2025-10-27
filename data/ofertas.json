@@ -1,0 +1,31 @@
+[
+    {
+        "modelo": "m1",
+        "imagen": "./images/productos/carretera/3.jpg",
+        "nombre": "Bicicleta de carretera",
+        "anchura": "700",
+        "altura": "700",
+        "precioAnterior": "<span class='precio'>Antes:</span><span class='tachado'> 745,00 € </span>",
+        "precioActual":"<span class='precio'>Ahora:</span> 650,00 €"
+    },
+
+     {
+        "modelo": "m2",
+        "imagen": "./images/productos/montana/7.jpg",
+        "nombre": "Bicicleta de montaña",
+        "anchura": "700",
+        "altura": "700",
+        "precioAnterior": "<span class='precio'>Antes:</span><span class='tachado'> 745,00 € </span>",
+        "precioActual":" <span class='precio'>Ahora:</span> 650,00 €"
+    },
+
+     {
+        "modelo": "m3",
+        "imagen": "./images/productos/urbanas/4.jpg",
+        "nombre": "Bicicleta urbana",
+        "anchura": "700",
+        "altura": "700",
+        "precioAnterior": "<span class='precio'>Antes:</span><span class='tachado'> 379,00 € </span>",
+        "precioActual":"<span class='precio'>Ahora:</span> 325,00 €"
+    }
+]
