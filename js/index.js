@@ -9,7 +9,7 @@
 */
 const ofertas = document.getElementById ("ofertas");
 
-	fetch("./../data/ofertas.json")
+	fetch("./data/ofertas.json")
 		.then(respuesta => respuesta.json())
 		.then(datos => {
 		//Si no hay problemas al cargar el json se introducen los datos
@@ -48,4 +48,5 @@ fetch("https://jsonplaceholder.typicode.com/users")
     .catch (error => {
     //Si se produce algún error al cargar el json, se pone un aviso en el desplegable
         clientes.innerHTML =`<option>Error al cargar los productos</option>`;
+
     })
